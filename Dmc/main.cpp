@@ -162,7 +162,7 @@ void MaxEveryFuckingThing()
 		if (redraw)
 		{
 			system("cls");
-			printf("Press F1 to Max the RedOrbs [%s]\n", enabled ? "Maxed" : "?");
+			printf("Press F1 to Max Everything [%s]\n", enabled ? "Maxed" : "?");
 			redraw = false;
 		}
 

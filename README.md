@@ -1,6 +1,10 @@
-### Dante Supremacy
+<div align="center">
 
-<img width="3000" height="1000" alt="68747470733a2f2f692e70696e696d672e636f6d2f31323030782f36632f61332f32322f36636133323261363931373936316164373163386462623138303861363966622e6a7067 1" src="https://c.tenor.com/Ttn2HfrxGbUAAAAd/tenor.gif" />
+<h1>Dante Supremacy</h1>
+
+<img width="498" height="236" alt="68747470733a2f2f692e70696e696d672e636f6d2f31323030782f36632f61332f32322f36636133323261363931373936316164373163386462623138303861363966622e6a7067 1" src="https://c.tenor.com/Ttn2HfrxGbUAAAAd/tenor.gif" />
+
+</div>
 
 A DMC3 HD Collection trainer - save editor in C++.
 
@@ -28,3 +32,5 @@ This project is licensed under the [Apache 2.0 license](https://github.com/satis
 ----
 
 **Made by [@Satisf1edang3l](https://github.com/satisfiedang3l) .**
+
+

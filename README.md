@@ -1,4 +1,4 @@
-<img width="3000" height="1000" alt="68747470733a2f2f692e70696e696d672e636f6d2f31323030782f36632f61332f32322f36636133323261363931373936316164373163386462623138303861363966622e6a7067 1" src="https://c.tenor.com/Ttn2HfrxGbUAAAAd/tenor.gif" />
+<img width="800" height="800" alt="68747470733a2f2f692e70696e696d672e636f6d2f31323030782f36632f61332f32322f36636133323261363931373936316164373163386462623138303861363966622e6a7067 1" src="https://c.tenor.com/Ttn2HfrxGbUAAAAd/tenor.gif" />
 
 A DMC3 HD Collection trainer - save editor in C++.
 
@@ -21,7 +21,7 @@ Nothing serious here, just some shit i made out of boredom. The code isn't that 
 so don't treat it as a reference.
 
 ### Licesnse
-This project is licensed under the [Apache 2.0 license](https://github.com/satisfiedang3l/Dante-Supremacy/blob/main/LICENSE).
+This project is licensed under the [MIT license](https://github.com/satisfiedang3l/Dante-Supremacy/blob/main/LICENSE).
 
 ----
 

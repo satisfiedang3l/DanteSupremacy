@@ -1,8 +1,10 @@
 <div align="center">
 
-<h1>Dante Supremacy</h1>
+<h3>Dante Supremacy <sup>SSS</sup></h3>
 
-<img width="498" height="236" alt="68747470733a2f2f692e70696e696d672e636f6d2f31323030782f36632f61332f32322f36636133323261363931373936316164373163386462623138303861363966622e6a7067 1" src="https://c.tenor.com/Ttn2HfrxGbUAAAAd/tenor.gif" />
+<img width="498" alt="Dante" src="https://c.tenor.com/Ttn2HfrxGbUAAAAd/tenor.gif" />
+
+<p><b>DMC3 HD Collection trainer & save editor</b></p>
 
 </div>
 

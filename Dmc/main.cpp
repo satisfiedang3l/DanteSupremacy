@@ -99,7 +99,6 @@ void MaxEveryFuckingThing()
 	const BYTE MaxItem = 99;
 	const float MaxHealth = 20000.0f;
 
-	bool enabled = false;
 	bool f1WasDown = false;
 	bool waitingShown = false;
 	bool redraw = true;
@@ -113,11 +112,7 @@ void MaxEveryFuckingThing()
 	while (hProc != NULL && GetExitCodeProcess(hProc, &exitCode) && exitCode == STILL_ACTIVE)
 	{
 		bool f1Down = (GetAsyncKeyState(VK_F1) & 0x8000) != 0;
-		if (f1Down && !f1WasDown)
-		{
-			enabled = !enabled;
-			redraw = true;
-		}
+		bool f1clicked = f1Down && !f1WasDown;
 		f1WasDown = f1Down;
 
 		uintptr_t orbsAddr = ResolvePointer(hProc, dmcBase + addrTable::orbsBase, { 0x28, 0x158 });
@@ -139,7 +134,7 @@ void MaxEveryFuckingThing()
 		}
 		waitingShown = false;
 
-		if (enabled)
+		if (f1clicked)
 		{
 			if (currentValue != MaxRedOrbs)
 				WriteProcessMemory(hProc, (LPVOID)orbsAddr, &MaxRedOrbs, sizeof(MaxRedOrbs), NULL);
@@ -162,7 +157,7 @@ void MaxEveryFuckingThing()
 		if (redraw)
 		{
 			system("cls");
-			printf("Press F1 to Max Everything [%s]\n", enabled ? "Maxed" : "?");
+			printf("Press F1 to Max Everything\n");
 			redraw = false;
 		}
 
@@ -301,7 +296,12 @@ int HexEditing()
 	file.flush();
 	file.close();
 
-	printf("All patches applied!\nu can run the game now");
+	std::string full = path;
+	std::string folder = full.substr(0, full.find_last_of("\\/"));
+
+	// im lazy af
+	ShellExecuteA(NULL, "explore", folder.c_str(), NULL, NULL, SW_SHOWNORMAL);
+	printf("All patches applied!\nu can run the game now\n");
 
 	return 0;
 }
